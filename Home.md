@@ -5,4 +5,4 @@ O que está sendo desenvolvido?
 * Cada transação será executada via API REST
 * Quando uma transação é enviada via API, seus dados serão encaminhados para o processador do pagamento
 
-
+![](https://files.fm/thumb_show.php?i=qqvdf537b)
