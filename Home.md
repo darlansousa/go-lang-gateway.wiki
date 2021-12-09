@@ -25,9 +25,9 @@ Caso de uso: "Process Transaction"
   * Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
   * A transação será publicada no Kafka 
 * Caso a transação não seja aprovada
- * Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
- * A transação será publicada no Kafka 
+  * Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
+  * A transação será publicada no Kafka 
 * Caso a transação seja aprovada:
- * Os dados da transação serão inseridos na base de dados com status approved
- * A transação será publicada no Kafka 
+  * Os dados da transação serão inseridos na base de dados com status approved
+  * A transação será publicada no Kafka 
 
