@@ -21,13 +21,13 @@ Caso de uso: "Process Transaction"
 * Receberá os dados de uma transação
 * Criará uma transação
 * Adicionará o cartão de crédito a essa transação
-> Se o catão de rédito for inválido:
-  > Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
-  > A transação será publicada no Kafka 
-> Caso a transação não seja aprovada
- > Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
- > A transação será publicada no Kafka 
-> Caso a transação seja aprovada:
- > Os dados da transação serão inseridos na base de dados com status approved
- > A transação será publicada no Kafka 
+* Se o catão de rédito for inválido:
+  * Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
+  * A transação será publicada no Kafka 
+* Caso a transação não seja aprovada
+ * Os dados da transação serão inseridos na base de dados com status rejected com a mensagem de erro
+ * A transação será publicada no Kafka 
+* Caso a transação seja aprovada:
+ * Os dados da transação serão inseridos na base de dados com status approved
+ * A transação será publicada no Kafka 
 
